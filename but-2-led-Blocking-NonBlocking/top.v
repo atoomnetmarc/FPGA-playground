@@ -36,7 +36,7 @@ module blocking (
   reg b1, b2, b3;
 
   /*
-  Blocking assignments execute one after the other. In this example, b3 has the same value as BUT after 1 clock cycle. It creates combinatory logic.
+  Blocking assignments execute one after the other. In this example, b3 has the same value as BUT after 1 clock cycle. It creates 1 flip-flop.
   */
   always @(posedge CLK) begin
     b1 = BUT;
@@ -59,7 +59,7 @@ module nonblocking (
   reg nb1, nb2, nb3;
 
   /*
-  Non-blocking assignments all execute at the same time. In this example, nb1 gets the value of BUT and nb2 gets the value that nb1 had in the previous clock cycle. It creates sequential logic.
+  Non-blocking assignments all execute at the same time. In this example, nb1 gets the value of BUT and nb2 gets the value that nb1 had in the previous clock cycle. It creates 3 flip-flops in series, so nb3 has the value of BUT after 3 clock cycles.
   */
   always @(posedge CLK) begin
     nb1 <= BUT;

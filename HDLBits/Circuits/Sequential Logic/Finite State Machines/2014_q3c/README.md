@@ -1,4 +1,4 @@
-https://hdlbits.01xz.net/wiki/Exams/2014_q3bfsm
+https://hdlbits.01xz.net/wiki/Exams/2014_q3c
 
 Moore Finite State Machine:\
 ![](statemachine.svg)
