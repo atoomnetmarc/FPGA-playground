@@ -4,4 +4,4 @@ https://hdlbits.01xz.net/wiki/Adder100i
 
 # Requirements
 
-None, does not fit iCE40HX8K-EVB board. Only for simulator.
+Only simulator. It does not fit on the iCE40HX8K-EVB board.

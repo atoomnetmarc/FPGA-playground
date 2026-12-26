@@ -1,10 +1,10 @@
 https://hdlbits.01xz.net/wiki/Exams/m2014_q6b
 
-*Note*: answer is not implemented using the required 3 flip-flops as stated in the question. My opinion is that the requirement is not realistic. Let the syntheses tools do the work for you and synthesize the best possible solution for your maintainable code.
+*Note*: my answer does not use the 3 flip-flops that the question requires. In my opinion that requirement is not realistic. Write maintainable code and let the synthesis tools find the best possible solution for you.
 
-Question asked for 3 flip-flops. Syntheses tool required 1 LUT.
+The question asks for 3 flip-flops. The synthesis tool needs 1 LUT.
 
-After syntheses for ice40:\
+After synthesis for iCE40:\
 ![](diagram-ice40.svg)
 
 # Requirements

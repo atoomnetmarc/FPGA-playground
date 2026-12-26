@@ -64,7 +64,7 @@ module top_module_tb ();
     #10 in = 1'b0;
     #10 in = 1'b0;
 
-    //State from S0 to S9 to to S1 to S0;
+    //State from S0 to S9 to S1 to S0;
     #10 in = 1'b1;
     #10 in = 1'b1;
     #10 in = 1'b1;

@@ -15,7 +15,7 @@ module top_module (
     output wire [7:0] min
 );
 
-  //This oneliner costs 119 ice40 logic cells.
+  //This one-liner costs 119 ice40 logic cells.
   /*
   assign min = (a < b && a < c && a < d) ? a :
                (b < c && b < d) ? b :
@@ -23,7 +23,7 @@ module top_module (
                d;
   */
 
-  //This is not the point of the exercise, but it is much clearer and as a bonus only consumes 75 ice40 logic cells.
+  //This is not the point of the exercise, but it is much clearer. As a bonus it uses only 75 ice40 logic cells.
   reg [7:0] min_i;
   always @(*) begin
     min_i = a;

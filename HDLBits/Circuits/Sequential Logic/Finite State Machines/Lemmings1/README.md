@@ -3,7 +3,7 @@ https://hdlbits.01xz.net/wiki/Lemmings1
 Diagram:\
 ![](diagram.svg)
 
-After syntheses for ice40:\
+After synthesis for iCE40:\
 ![](diagram-ice40.svg)
 
 Netlistsvg:\

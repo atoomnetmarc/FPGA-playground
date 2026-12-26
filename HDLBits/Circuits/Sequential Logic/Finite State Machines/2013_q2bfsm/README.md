@@ -1,8 +1,8 @@
 https://hdlbits.01xz.net/wiki/Exams/2013_q2bfsm
 
-**Note to self*: *`When x has produced the values 1, 0, 1 in three successive clock cycles`*
-This means that all kinds of patterns can be thrown at `x` before the correct `101` sequence appears.
-After finally understanding the question I added extra states (identified by red arrows) to my state machine to pass the simulation. Those states where missing in my first tries to solve the question.
+**Note to self**: *`When x has produced the values 1, 0, 1 in three successive clock cycles`*
+This means that `x` can get all kinds of patterns thrown at it before the correct `101` sequence appears.
+When I finally understood the question, I added extra states (marked with red arrows) to my state machine to pass the simulation. Those states were missing in my first tries.
 
 Moore Finite State Machine:\
 ![](statemachine.svg)

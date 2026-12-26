@@ -4,4 +4,4 @@ https://hdlbits.01xz.net/wiki/Mux9to1v
 
 # Requirements
 
-Only sim.
+Only simulator.

@@ -14,11 +14,11 @@ module top_module (
     output reg [(SIZE_X*SIZE_Y)-1:0] q
 );
 
-  //Fixed width 16x16, do not change without manually changing the matrix view below.
+  //Fixed size of 16x16. If you change it, also change the matrix view below by hand.
   parameter SIZE_X = 16;
   parameter SIZE_Y = 16;
 
-  //gtkwave debug matrix view of array.
+  //Matrix view of the array, for debugging in gtkwave.
   wire [15:0] r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15;
   assign r0  = q[0+:SIZE_X];
   assign r1  = q[16+:SIZE_X];

@@ -1,6 +1,6 @@
-# What are this?
+# What is this?
 
-Press button, light up LED. Only this is using a clock.
+Press a button, light up an LED, but this one uses a clock.
 
 ![](diagram.svg)
 

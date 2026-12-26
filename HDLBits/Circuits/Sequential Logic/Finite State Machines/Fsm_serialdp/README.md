@@ -1,6 +1,6 @@
 https://hdlbits.01xz.net/wiki/Fsm_serialdp
 
-Note: by hdlbits provided `parity` module not used.
+Note: I do not use the `parity` module that HDLBits provides.
 
 Moore Finite State Machine:\
 ![](statemachine.svg)

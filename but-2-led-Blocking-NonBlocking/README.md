@@ -1,6 +1,6 @@
-# What are this?
+# What is this?
 
-Press button, light up LED, but with blocking and non-blocking assignments.
+Press a button, light up an LED, but with blocking and non-blocking assignments.
 
 ![](blocking.svg)
 ![](nonblocking.svg)

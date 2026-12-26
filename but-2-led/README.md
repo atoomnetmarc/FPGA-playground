@@ -1,6 +1,6 @@
-# What are this?
+# What is this?
 
-Press button, light up LED.
+Press a button, light up an LED.
 
 ![](diagram.svg)
 

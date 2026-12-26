@@ -3,7 +3,7 @@ https://hdlbits.01xz.net/wiki/Always_case2
 Diagram:\
 ![](diagram.svg)
 
-After syntheses for ice40:\
+After synthesis for iCE40:\
 ![](diagram-ice40.svg)
 
 # Requirements
